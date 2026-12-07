@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import { CornerUpLeft, Menu, Search, ShoppingBag, X } from 'lucide-react';
 
-const avatarUrl = 'https://polo-pecan-73837341.figma.site/_assets/v11/ca8093996e970200cbcf8bde8744175e52da5a79.png';
 
 const links = [
   { label: 'О бренде', href: '#about' },
@@ -55,7 +54,6 @@ function Navbar() {
         <button className="menu-toggle" type="button" aria-label={isMenuOpen ? 'Закрыть меню' : 'Открыть меню'} aria-expanded={isMenuOpen} aria-controls="mobile-navigation" onClick={() => setIsMenuOpen((open) => !open)}>
           {isMenuOpen ? <X /> : <Menu />}
         </button>
-        <img className="user-avatar" src={avatarUrl} alt="Профиль пользователя" onError={(event) => { event.currentTarget.style.visibility = 'hidden'; }} />
       </div>
 
       <div id="mobile-navigation" className={`mobile-menu ${isMenuOpen ? 'mobile-menu--open' : ''}`} aria-hidden={!isMenuOpen}>
