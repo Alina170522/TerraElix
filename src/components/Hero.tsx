@@ -25,7 +25,7 @@ function Hero() {
         className="hero-product"
         src={productImage}
         alt="Банка растительных капсул TerraElix"
-        onError={(event) => { event.currentTarget.src = `${import.meta.env.BASE_URL}products/herbix-green.svg`; }}
+        onError={(event) => { event.currentTarget.src = `${import.meta.env.BASE_URL}products/herbix-green.webp`; }}
       />
     </section>
   );
