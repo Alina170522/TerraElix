@@ -20,7 +20,7 @@ function FooterPanels() {
         <img src={packImage} alt="Упаковка TerraElix" onError={(event) => { event.currentTarget.style.display = 'none'; }} />
         <div>
           <strong>+14 тыс.</strong>
-          <p>Люди уже заботятся<br className="desktop-break" /> о своём самочувствии.</p>
+          <p>Людей уже заботятся<br className="desktop-break" /> о своём самочувствии.</p>
         </div>
       </article>
     </section>
