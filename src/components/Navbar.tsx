@@ -48,9 +48,9 @@ function Navbar() {
 
       <div className="header-actions">
         <div className="desktop-actions" aria-label="Быстрые действия">
-          <button type="button" aria-label="Поиск"><Search /></button>
-          <button type="button" aria-label="Корзина"><ShoppingBag /></button>
-          <button type="button" aria-label="Возврат"><CornerUpLeft /></button>
+          <a href="#products" aria-label="Перейти к каталогу"><Search /></a>
+          <a href="#products" aria-label="Перейти к корзине"><ShoppingBag /></a>
+          <a href="#top" aria-label="Вернуться в начало"><CornerUpLeft /></a>
         </div>
         <button className="menu-toggle" type="button" aria-label={isMenuOpen ? 'Закрыть меню' : 'Открыть меню'} aria-expanded={isMenuOpen} aria-controls="mobile-navigation" onClick={() => setIsMenuOpen((open) => !open)}>
           {isMenuOpen ? <X /> : <Menu />}
