@@ -80,3 +80,26 @@
     max-height: 90%;
   }
 }
+
+
+/* Catalog artwork: show the complete three-jar composition without edge cropping */
+.catalog-gallery { background: #f0f2ed; overflow: hidden; }
+.catalog-gallery-halo { display: none; }
+.catalog-products-image {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 900px;
+  object-fit: contain;
+  object-position: center;
+}
+@media (max-width: 767px) {
+  .catalog-gallery { height: clamp(270px, 78vw, 360px); background: #f0f2ed; }
+  .catalog-products-image { padding: 12px 8px; }
+}
+@media (max-width: 370px) {
+  .catalog-gallery { height: 280px; }
+  .catalog-products-image { padding-inline: 4px; }
+}
