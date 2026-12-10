@@ -35,4 +35,3 @@ npm run build
 
 При каждом push в ветку `main` GitHub Actions устанавливает зависимости, проверяет проект и публикует папку `dist` на GitHub Pages.
 
-Для проектного сайта Vite использует базовый путь `/TerraElix/`. Если GitHub Pages ещё не включён для репозитория, в Settings → Pages нужно один раз выбрать Source: GitHub Actions.
