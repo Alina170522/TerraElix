@@ -1,4 +1,4 @@
-# TerraElix
+# TerraElix(проект в разработке)
 
 Адаптивный демонстрационный сайт бренда TerraElix на React, TypeScript и Vite.
 
