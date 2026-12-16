@@ -1,7 +1,7 @@
 import { ArrowUpRight } from 'lucide-react';
 
 const heroBackground = 'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260624_110248_b62f758d-f68c-4045-a7b4-91771d6d0a0f.png&w=1280&q=85';
-const productImage = `${import.meta.env.BASE_URL}products/terraelix-three-jars.png`;
+const productImage = `${import.meta.env.BASE_URL}products/hero.png`;
 
 function Hero() {
   return (
@@ -24,6 +24,8 @@ function Hero() {
       <img
         className="hero-product"
         src={productImage}
+        width={1122}
+        height={1402}
         alt="Банка растительных капсул TerraElix"
       />
     </section>
